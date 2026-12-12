@@ -46,23 +46,30 @@ I'm interested in software development, programming and technology. I enjoy lear
 
 ---
 
-## Featured Projects
+## Projects
 
-<div align="center">
-
-### TASKFLOW
-Task management web application developed as my CS50 final project.
-
-### Huffman File Compressor
-A file compression and decompression application implemented in Java using the Huffman coding algorithm.
-
-- **Language:** Java
-- **Build Tool:** Gradle
-- **Concepts:** Data Structures, Binary Trees, Priority Queues and File Handling.
-- **Course:** Algorithms and Data Structures – UTN.
-
-[View Repository](https://github.com/Tobias120606/Huffman-file-compressor)
-
+<table>
+  <tr>
+    <td><strong><span style="color:#8B9CFF">01</span></strong></td>
+    <td>
+      <strong>Huffman File Compressor</strong><br/>
+      <sub>Java · Gradle · Data Structures · Algorithms</sub><br/>
+      File compression and decompression using the Huffman coding algorithm.<br/>
+      <a href="https://github.com/Tobias120606/Huffman-file-compressor">View repository →</a>
+    </td>
+    <td><strong>UTN</strong></td>
+  </tr>
+  <tr>
+    <td><strong><span style="color:#8B9CFF">02</span></strong></td>
+    <td>
+      <strong>TASKFLOW</strong><br/>
+      <sub>Python · Flask · SQL · HTML · CSS</sub><br/>
+      Task management web application developed as my CS50x final project.<br/>
+      <a href="YOUR_TASKFLOW_REPOSITORY_LINK">View repository →</a>
+    </td>
+    <td><strong>CS50x</strong></td>
+  </tr>
+</table>
 </div>
 
 ---
