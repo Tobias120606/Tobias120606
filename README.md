@@ -53,8 +53,15 @@ I'm interested in software development, programming and technology. I enjoy lear
 ### TASKFLOW
 Task management web application developed as my CS50 final project.
 
-### Boca Juniors Website
-A website dedicated to Boca Juniors, featuring the club's history, championships and stadium.
+### Huffman File Compressor
+A file compression and decompression application implemented in Java using the Huffman coding algorithm.
+
+- **Language:** Java
+- **Build Tool:** Gradle
+- **Concepts:** Data Structures, Binary Trees, Priority Queues and File Handling.
+- **Course:** Algorithms and Data Structures – UTN.
+
+[View Repository](https://github.com/Tobias120606/Huffman-file-compressor)
 
 </div>
 
