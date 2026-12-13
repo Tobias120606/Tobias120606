@@ -74,7 +74,7 @@ I'm interested in software development, programming and technology. I enjoy lear
     <td><strong><span style="color:#8B9CFF">02</span></strong></td>
     <td>
       <strong>TASKFLOW</strong><br/>
-      <sub>Python · Flask · SQL · HTML · CSS</sub><br/>
+      <sub>Python · Flask · SQLite · HTML · CSS · Javascript</sub><br/>
       Task management web application developed as my CS50x final project.<br/>
       <a href="https://github.com/Tobias120606/Taskflow">View repository →</a>
     </td>
