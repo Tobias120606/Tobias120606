@@ -68,7 +68,7 @@ I'm interested in software development, programming and technology. I enjoy lear
       File compression and decompression using the Huffman coding algorithm.<br/>
       <a href="https://github.com/Tobias120606/Huffman-file-compressor">View repository →</a>
     </td>
-    <td><strong>UTN</strong></td>
+    <td align="center"><strong>UTN</strong></td>
   </tr>
   <tr>
     <td><strong><span style="color:#8B9CFF">02</span></strong></td>
@@ -78,7 +78,7 @@ I'm interested in software development, programming and technology. I enjoy lear
       Task management web application developed as my CS50x final project.<br/>
       <a href="YOUR_TASKFLOW_REPOSITORY_LINK">View repository →</a>
     </td>
-    <td><strong>CS50x</strong></td>
+    <td align="center"><strong>CS50x</strong></td>
   </tr>
 </table>
 </div>
